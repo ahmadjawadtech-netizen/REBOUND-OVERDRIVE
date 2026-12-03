@@ -70,8 +70,3 @@ REBOUND-OVERDRIVE/
 * **Storage:** Browser `localStorage` for coins, unlocked sectors, difficulty preference, and cosmetics
 * **Language:** Vanilla ES6+ JavaScript (Zero external libraries or assets)
 
----
-
-## 📄 License
-
-Distributed under the **MIT License**. Feel free to fork, customize, or wrap for web and mobile platforms.
